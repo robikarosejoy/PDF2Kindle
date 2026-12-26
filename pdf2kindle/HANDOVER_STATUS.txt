@@ -1,0 +1,9 @@
+PDF2Kindle — handover status
+
+This ZIP is a cleaned source-code handover. Virtual environments, node_modules, generated output folders and previous test uploads were excluded; install dependencies using the README.
+
+Implemented: local PDF upload, extraction, section detection, EPUB generation, HTML preview, report and download. Preview image routing and host-dependent frontend API URL are included in this handover.
+
+Not implemented: automatic KDP authentication, cover generation, KDP upload or final publication. The KDP submission is a manual account-holder step documented in KDP_SUBMISSION_GUIDE.md.
+
+Testing status: source files were inspected and Python syntax was checked during packaging. A full end-to-end browser/KDP test has not been performed in this environment. Run TEST_CHECKLIST.md on Ahmed's machine before claiming the workflow has passed.
